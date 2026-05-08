@@ -1,0 +1,13 @@
+c = True 
+print(type(c))
+d = str(c)
+print(type(d))
+
+e = 5555
+print(type(e))
+f = str(e)
+print(type(f))
+
+w = 4.5
+q = int(w)
+print(type(q))
